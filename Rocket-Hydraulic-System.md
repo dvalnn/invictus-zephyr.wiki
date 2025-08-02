@@ -8,3 +8,12 @@ Actuated by the HYDRAs
 Read / Sampled by the HYDRAs
 * Pressure Transducers
 * Temperature Probes
+
+
+
+## Upper Feed HYDRA
+### Solenoids
+* VSL2 Solenoid Valve
+* VSV2 Venting Solenoid Valve
+### Sensors
+* TI-UF Temperature Probe
