@@ -9,11 +9,18 @@ Read / Sampled by the HYDRAs
 * Pressure Transducers
 * Temperature Probes
 
-
-
 ## Upper Feed HYDRA
 ### Solenoids
 * VSL2 Solenoid Valve
 * VSV2 Venting Solenoid Valve
 ### Sensors
-* TI-UF Temperature Probe
+* TI-UF Temperature Upper Feed Probe
+
+## Lower Feed HYDRA
+### Solenoids
+* VSA1 Solenoid Abort Valve
+* VSL1 Solenoid Main Valve
+### Sensors
+* TI-LF Temperature Lower Feed Probe
+* PI-LF Pressure Lower Feed Transducer
+* PI-CC Pressure Combustion Chamber Transducer
